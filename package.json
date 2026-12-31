@@ -1,0 +1,9 @@
+{
+  "name": "qa-08-security-redirect",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check src/redirect.js && node --check src/callback.js"
+  }
+}
