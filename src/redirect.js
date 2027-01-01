@@ -23,8 +23,7 @@ function isSafeRelativePathWhenDecoded(value) {
     try {
       next = decodeURIComponent(current);
     } catch {
-      // A literal "%" left by an earlier pass (e.g. "%25") is not a bypass.
-      return i > 0;
+      return false;
     }
     if (next === current) {
       return true;

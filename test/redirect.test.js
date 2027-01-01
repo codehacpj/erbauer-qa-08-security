@@ -35,6 +35,7 @@ const rejected = [
   "/%5Cevil.com",
   "%2F%2Fevil.com",
   "/%252Fevil.com",
+  "/%252Fevil.com%25zz",
   "/%zz",
   "/\t/evil.com",
   "data:text/html,x",
